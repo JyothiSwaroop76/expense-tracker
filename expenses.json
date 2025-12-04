@@ -1,0 +1,14 @@
+[
+  {
+    "title": "groceries",
+    "amount": 500,
+    "category": "Food",
+    "date": "2025-06-26T03:46:04.483Z"
+  },
+  {
+    "title": "clothes",
+    "amount": 250,
+    "category": "Other",
+    "date": "2025-06-26T03:52:39.286Z"
+  }
+]
